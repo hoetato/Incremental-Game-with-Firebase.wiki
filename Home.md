@@ -61,9 +61,9 @@ Menambahkan fitur auto collect system agar dapat tetap mengumpulkan uang walau t
 
 # **4 Technical Design**
 ## ***4.1 Class Diagram***
-<img src="(https://github.com/hoetato/Incremental-Game-with-Firebase/blob/main/diagram/class-diagram-incremental-game-Page-1.drawio.png)" alt="Class Diagram" width="1080"><br>
+<img src="https://github.com/hoetato/Incremental-Game-with-Firebase/blob/main/diagram/class-diagram-incremental-game-Page-1.drawio.png" alt="Class Diagram" width="1080"><br>
 ## ***4.2 Activity Diagram***
-![](file:///C:/Users/asus/Downloads/class-diagram-incremental-game-Page-2.drawio.png)
+<img src="https://github.com/hoetato/Incremental-Game-with-Firebase/blob/main/diagram/class-diagram-incremental-game-Page-2.drawio.png?raw=true" width="1080"><br>
 
 # **5 Administrative Data**
 ## ***5.1 Server***
