@@ -5,8 +5,8 @@
 | **Time** | **Ver** | **Author** | **Changes** |
 | --- | --- | --- | --- |
 | 12-09-2021 | 0.1 | Caroline Blessica | Pembuatan Incremental Game |
-| 30-09-2021 | 0.2 | Caroline Blessica | Penambahan fitur: local save dan load |
-| 01-10-2021 | 0.3 | Caroline Blessica | Pengimplementasian firebase untuk save dan load to cloud |
+| 02-09-2021 | 0.2 | Caroline Blessica | Penambahan fitur: local save dan load |
+| 03-10-2021 | 0.3 | Caroline Blessica | Pengimplementasian firebase untuk save dan load to cloud |
 
 # **Table of Content**
 
@@ -93,7 +93,7 @@ Menambahkan fitur auto collect system agar dapat tetap mengumpulkan uang walau t
 |Password|||
 
 # **6 Reusable Codes**
-## ***6.1 Modul User Progress Data***
+## ***6.1 Modul User Progress Data**
 ### **6.1.1 Description**
 Modul ini berguna untuk menyimpan progress player dengan menentukan apa yang ingin disimpan. Modul ini terdiri dari class UserProgressData.cs
 
@@ -103,10 +103,10 @@ Cara modul ini bekerja adalah dengan menentukan progress apa yang akan disimpan,
 
 ## **6.2 Modul User Data Manager**
 ### ***6.2.1 Description***
-zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
+Modul ini berguna untuk merapihkan dan mengatur data progress player pada UserProgressData. Modul User Data Manager akan mengatur progress user yang akan disimpan dengan cloud. Modul ini terdiri dari class UserDataManager.cs
 
 ### **6.2.2 How to Use**
-zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
+Cara modul ini bekerja yaitu dengan membuat key dalam class yang berguna sebagai key data. Kemudian digunakan pada modul pengatur gameplay pada modul lalu ganti variabel progress pemain yang ingin disimpan dengan UserDataManager.
 
 ## ***6.3 Modul Analytics***
 ### **6.3.1 Description**
