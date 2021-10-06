@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | 12-09-2021 | 0.1 | Caroline Blessica | Pembuatan Incremental Game |
 | 02-09-2021 | 0.2 | Caroline Blessica | Penambahan fitur: local save dan load |
-| 03-10-2021 | 0.3 | Caroline Blessica | Pengimplementasian firebase untuk save dan load to cloud |
+| 03-10-2021 | 0.3 | Caroline Blessica | Pengimplementasian firebase : cloud save dan load |
 
 # **Table of Content**
 
