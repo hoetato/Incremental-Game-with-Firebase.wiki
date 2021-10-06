@@ -18,10 +18,10 @@ Incremental game ini ditujukan kepada casual player yang biasa bermain game-game
 
 ## ***1.2 Project Scope***
 Fitur-fitur yang terdapat dalam game ini : 
-1. Auto collect system
-2. Resource berupa gold
-3. Upgrade level
-4. Unlock resource
+1. Resource berupa gold
+2. Auto Collect System
+3. Unlock Resource
+4. Upgrade Resource level
 5. Achievement
 6. Save dan load lokal
 7. Save dan load ke firebase
