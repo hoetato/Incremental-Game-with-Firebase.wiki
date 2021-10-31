@@ -76,7 +76,7 @@ Analytics memiliki Event dan User Properties. Event sebagai data atau history ke
 ## ***4.1 Class Diagram***
 <img src="https://github.com/hoetato/Incremental-Game-with-Firebase/blob/main/diagram/class-diagram-incremental-game-Page-1.drawio.png" alt="Class Diagram" width="1080"><br>
 ## ***4.2 Activity Diagram***
-<img src="https://github.com/hoetato/Incremental-Game-with-Firebase/blob/main/diagram/class-diagram-incremental-game-Page-2.drawio.png?raw=true" width="1080"><br>
+<img src="https://github.com/hoetato/Incremental-Game-with-Firebase/blob/4cf0cb43a2b2aa318a19843ed69f29f6bcf77ffd/diagram/Untitled%20Diagram.drawio.png?raw=true" width="1080"><br>
 
 # **5 Administrative Data**
 ## ***5.1 Firebase***
